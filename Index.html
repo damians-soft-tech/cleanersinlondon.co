@@ -1,0 +1,835 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cleaners in London | We Clean, You Relax.</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+scroll-behavior:smooth;
+font-family:Arial,Helvetica,sans-serif;
+}
+
+body{
+background:#f8fbff;
+color:#333;
+line-height:1.7;
+overflow-x:hidden;
+width:100%;
+}
+html{
+overflow-x:hidden;
+width:100%;
+}
+
+img{
+max-width:100%;
+height:auto;
+display:block;
+}
+
+header{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+background:#fff;
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:15px 8%;
+box-shadow:0 3px 15px rgba(0,0,0,.08);
+z-index:999;
+}
+
+.logo{
+display:flex;
+align-items:center;
+gap:10px;
+}
+
+.logo img{
+width:55px;
+height:55px;
+border-radius:50%;
+}
+
+.logo h2{
+font-size:22px;
+color:#0d47a1;
+}
+
+nav a{
+text-decoration:none;
+margin-left:25px;
+font-weight:bold;
+color:#444;
+transition:.3s;
+}
+
+nav a:hover{
+color:#00a651;
+}
+
+.hero{
+
+padding:150px 8% 80px;
+
+display:flex;
+
+align-items:center;
+
+justify-content:space-between;
+
+flex-wrap:wrap;
+
+gap:40px;
+
+}
+.hero-text{
+
+flex:1;
+
+min-width:280px;
+
+}
+
+}
+
+.hero-text h1{
+
+font-size:55px;
+
+color:#0d47a1;
+
+margin-bottom:20px;
+
+line-height:1.2;
+
+}
+
+.hero-text span{
+
+color:#00a651;
+
+}
+
+.hero-text p{
+
+font-size:18px;
+
+margin-bottom:30px;
+
+color:#666;
+
+}
+
+.btn{
+
+display:inline-block;
+
+padding:16px 35px;
+
+background:#00a651;
+
+color:white;
+
+text-decoration:none;
+
+border-radius:40px;
+
+font-weight:bold;
+
+transition:.3s;
+
+}
+
+.btn:hover{
+
+background:#0d47a1;
+
+transform:translateY(-3px);
+
+}
+
+.hero-image{
+
+flex:1;
+
+text-align:center;
+
+min-width:280px;
+
+}
+.hero-image img{
+
+width:100%;
+
+max-width:560px;
+
+border-radius:25px;
+
+box-shadow:0 20px 45px rgba(0,0,0,.15);
+
+}
+
+.stats{
+
+display:flex;
+
+gap:25px;
+
+margin-top:40px;
+
+flex-wrap:wrap;
+
+}
+
+.stat{
+
+background:white;
+
+padding:20px;
+
+border-radius:15px;
+
+box-shadow:0 10px 30px rgba(0,0,0,.08);
+
+min-width:140px;
+
+text-align:center;
+
+}
+
+.stat h2{
+
+color:#00a651;
+
+font-size:30px;
+
+}
+
+.about{
+
+padding:90px 8%;
+
+display:flex;
+
+justify-content:space-between;
+
+align-items:center;
+
+gap:50px;
+
+flex-wrap:wrap;
+
+background:white;
+
+}
+
+.about-image{
+
+flex:1;
+
+min-width:280px;
+
+}
+
+.about-image img{
+
+width:100%;
+
+border-radius:20px;
+
+}
+.about-text{
+
+flex:1;
+
+min-width:280px;
+
+}
+
+.about-text h4{
+
+color:#00a651;
+
+font-size:18px;
+
+margin-bottom:10px;
+
+}
+
+.about-text h2{
+
+font-size:40px;
+
+color:#0d47a1;
+
+margin-bottom:20px;
+
+}
+
+.about-text p{
+
+margin-bottom:20px;
+
+font-size:17px;
+
+color:#666;
+
+}
+
+.check{
+
+margin-bottom:12px;
+
+font-weight:bold;
+
+}
+@media(max-width:900px){
+
+.hero h1{
+
+font-size:40px;
+
+}
+
+nav{
+
+display:none;
+
+}
+
+header{
+
+padding:15px 5%;
+
+}
+
+.hero,.about{
+
+padding-left:5%;
+
+padding-right:5%;
+
+}
+
+}
+
+@media(max-width:600px){
+
+.hero-text h1{
+
+font-size:32px;
+
+}
+
+.about-text h2{
+
+font-size:30px;
+
+}
+
+.logo h2{
+
+font-size:18px;
+
+}
+
+.stats{
+
+justify-content:center;
+
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">
+
+<img src="logo.jpg">
+
+<h2>Cleaners in London</h2>
+
+</div>
+
+<nav>
+
+<a href="#">Home</a>
+
+<a href="#">About</a>
+
+<a href="#">Services</a>
+
+<a href="#">Contact</a>
+
+</nav>
+
+</header>
+
+<section class="hero">
+
+<div class="hero-text">
+
+<h1>Professional Cleaning Services <span>Across London</span></h1>
+
+<p>
+
+We Clean, You Relax.
+
+Experience trusted domestic and commercial cleaning services delivered by experienced professionals serving every area of London.
+
+</p>
+<a href="https://wa.me/2349124624043?text=Hello,%20I%20would%20like%20to%20book%20a%20professional%20cleaning%20service.%20Could%20you%20please%20provide%20me%20with%20a%20quote?" class="btn" target="_blank">Get a Free Quote</a>
+
+<div class="stats">
+
+<div class="stat">
+
+<h2>100%</h2>
+
+<p>Reliable</p>
+
+</div>
+
+<div class="stat">
+
+<h2>7 Days</h2>
+
+<p>Availability</p>
+
+</div>
+
+<div class="stat">
+
+<h2>London</h2>
+
+<p>Coverage</p>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="hero-image">
+
+<img src="Image1.jpg">
+
+</div>
+
+</section>
+
+<section class="about">
+
+<div class="about-image">
+
+<img src="Image2.jpg">
+
+</div>
+
+<div class="about-text">
+
+<h4>ABOUT US</h4>
+
+<h2>Your Trusted Cleaning Experts</h2>
+
+<p>
+
+At Cleaners in London, we provide reliable, affordable and high-quality cleaning services tailored to your needs. Whether you need end of tenancy cleaning, deep cleaning or regular housekeeping, our experienced team is ready to help.
+
+</p>
+
+<p class="check">✔ Experienced Professional Cleaners</p>
+
+<p class="check">✔ Affordable Prices</p>
+
+<p class="check">✔ Flexible Scheduling</p>
+
+<p class="check">✔ Serving All London</p>
+<a href="https://wa.me/2349124624043?text=Hello,%20I%20would%20like%20to%20book%20a%20professional%20cleaning%20service.%20Could%20you%20please%20provide%20me%20with%20a%20quote?" class="btn" target="_blank">Book Today</a>
+
+</div>
+
+</section>
+<section style="padding:90px 8%;background:#f5f9fd;">
+
+<div style="text-align:center;margin-bottom:60px;">
+
+<h4 style="color:#00a651;font-size:18px;">OUR SERVICES</h4>
+
+<h2 style="font-size:40px;color:#0d47a1;">Professional Cleaning Solutions</h2>
+
+<p style="color:#666;font-size:18px;margin-top:15px;">
+We provide reliable and affordable cleaning services tailored for homes, apartments and businesses throughout London.
+</p>
+
+</div>
+
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:30px;">
+
+<div style="background:#fff;border-radius:20px;padding:25px;box-shadow:0 10px 25px rgba(0,0,0,.08);">
+
+<img src="Image3.jpg" style="width:100%;border-radius:15px;margin-bottom:20px;">
+
+<h3 style="color:#0d47a1;">End of Tenancy Cleaning</h3>
+
+<p style="margin-top:15px;color:#666;">
+Moving out? We provide detailed end-of-tenancy cleaning that helps leave your property spotless and ready for inspection.
+</p>
+
+</div>
+
+<div style="background:#fff;border-radius:20px;padding:25px;box-shadow:0 10px 25px rgba(0,0,0,.08);">
+
+<img src="Image5.jpg" style="width:100%;border-radius:15px;margin-bottom:20px;">
+
+<h3 style="color:#0d47a1;">Deep House Cleaning</h3>
+
+<p style="margin-top:15px;color:#666;">
+Our deep cleaning service reaches every corner of your home, leaving every room fresh, hygienic and sparkling clean.
+</p>
+
+</div>
+
+<div style="background:#fff;border-radius:20px;padding:25px;box-shadow:0 10px 25px rgba(0,0,0,.08);">
+
+<img src="Image1.jpg" style="width:100%;border-radius:15px;margin-bottom:20px;">
+
+<h3 style="color:#0d47a1;">Regular Housekeeping</h3>
+
+<p style="margin-top:15px;color:#666;">
+Weekly, fortnightly or daily housekeeping services designed to keep your home clean and comfortable all year round.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<section style="padding:90px 8%;background:white;">
+
+<div style="display:flex;flex-wrap:wrap;gap:50px;align-items:center;">
+
+<div style="flex:1;min-width:280px;">
+
+<img src="Image6.jpg" style="width:100%;border-radius:25px;box-shadow:0 15px 40px rgba(0,0,0,.15);">
+
+</div>
+<div style="flex:1;min-width:280px;">
+<h4 style="color:#00a651;">WHY CHOOSE US</h4>
+
+<h2 style="font-size:40px;color:#0d47a1;margin:20px 0;">
+Cleaning That Gives You Peace Of Mind
+</h2>
+
+<p style="color:#666;font-size:17px;">
+
+Our experienced cleaners deliver exceptional cleaning standards with flexible appointments and affordable prices. Customer satisfaction is always our priority.
+
+</p>
+
+<div style="margin-top:35px;">
+
+<p style="margin-bottom:15px;font-size:18px;">✔ Experienced Professionals</p>
+
+<p style="margin-bottom:15px;font-size:18px;">✔ Affordable Prices</p>
+
+<p style="margin-bottom:15px;font-size:18px;">✔ Flexible Appointments</p>
+
+<p style="margin-bottom:15px;font-size:18px;">✔ Friendly Customer Service</p>
+
+<p style="margin-bottom:15px;font-size:18px;">✔ Serving Every Area Of London</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section style="padding:90px 8%;background:linear-gradient(135deg,#0d47a1,#00a651);color:white;text-align:center;">
+
+<h2 style="font-size:45px;margin-bottom:25px;">
+
+Need Professional Cleaning Today?
+
+</h2>
+
+<p style="font-size:20px;max-width:700px;margin:auto;">
+
+Whether you need a one-time deep clean or regular housekeeping, our experienced team is ready to help.
+
+</p>
+
+<a href="https://wa.me/2349124624043?text=Hello,%20I%20would%20like%20to%20book%20a%20professional%20cleaning%20service.%20Could%20you%20please%20provide%20me%20with%20a%20quote?" class="btn" target="_blank" style="display:inline-block;margin-top:35px;background:white;color:#0d47a1;padding:18px 40px;border-radius:40px;text-decoration:none;font-weight:bold;font-size:18px;">
+  
+
+Get A Free Quote
+
+</a>
+
+</section>
+
+<section style="padding:90px 8%;background:#f5f9fd;">
+
+<div style="text-align:center;">
+
+<h4 style="color:#00a651;">TESTIMONIALS</h4>
+
+<h2 style="font-size:40px;color:#0d47a1;margin:15px 0 50px;">
+What Our Customers Say
+</h2>
+
+</div>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:50px;">
+
+<div style="background:white;padding:30px;border-radius:20px;box-shadow:0 10px 25px rgba(0,0,0,.08);">
+
+⭐⭐⭐⭐⭐
+
+<p style="margin:20px 0;color:#666;">
+
+Excellent service. The cleaners arrived on time and left our home spotless. Highly recommended.
+
+</p>
+
+<b>— Sarah M.</b>
+
+</div>
+
+<div style="background:white;padding:30px;border-radius:20px;box-shadow:0 10px 25px rgba(0,0,0,.08);">
+
+⭐⭐⭐⭐⭐
+
+<p style="margin:20px 0;color:#666;">
+
+Fantastic end of tenancy cleaning. We received our full deposit back thanks to their amazing work.
+
+</p>
+
+<b>— James T.</b>
+
+</div>
+
+<div style="background:white;padding:30px;border-radius:20px;box-shadow:0 10px 25px rgba(0,0,0,.08);">
+
+⭐⭐⭐⭐⭐
+
+<p style="margin:20px 0;color:#666;">
+
+Reliable, friendly and affordable. I'll definitely use them again.
+
+</p>
+
+<b>— Emma L.</b>
+
+</div>
+
+</div>
+
+</section>
+<section id="contact" style="padding:90px 8%;background:#ffffff;">
+
+<div style="text-align:center;margin-bottom:60px;">
+
+<h4 style="color:#00a651;">CONTACT US</h4>
+
+<h2 style="font-size:42px;color:#0d47a1;">Book Your Cleaning Today</h2>
+
+<p style="color:#666;font-size:18px;margin-top:15px;">
+Get in touch today for a free quotation. We are ready to serve every area of London.
+</p>
+
+</div>
+
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(350px,1fr));gap:50px;">
+
+<div>
+
+<h3 style="color:#0d47a1;margin-bottom:25px;">Contact Information</h3>
+
+<p style="margin-bottom:18px;font-size:18px;">
+📍 Serving All London
+</p>
+
+<p style="margin-bottom:18px;font-size:18px;">
+📞 +44 20 7946 1234
+</p>
+
+<p style="margin-bottom:18px;font-size:18px;">
+✉ info@cleanersinlondon.co.uk
+</p>
+
+<p style="margin-bottom:18px;font-size:18px;">
+🌐 Facebook Link Here
+</p>
+
+<div style="margin-top:35px;padding:25px;border-radius:20px;background:#f5f9fd;">
+
+<h3 style="color:#0d47a1;">Business Hours</h3>
+
+<p style="margin-top:20px;">Monday - Sunday</p>
+
+<p>Available On Short Notice</p>
+
+<p>Flexible Appointment Times</p>
+
+</div>
+
+</div>
+
+<div>
+
+<form>
+
+<input type="text" placeholder="Your Name" style="width:100%;padding:18px;border-radius:12px;border:1px solid #ddd;margin-bottom:20px;font-size:16px;">
+
+<input type="email" placeholder="Your Email" style="width:100%;padding:18px;border-radius:12px;border:1px solid #ddd;margin-bottom:20px;font-size:16px;">
+
+<input type="text" placeholder="Phone Number" style="width:100%;padding:18px;border-radius:12px;border:1px solid #ddd;margin-bottom:20px;font-size:16px;">
+
+<textarea placeholder="Tell us about your cleaning needs..." style="width:100%;height:180px;padding:18px;border-radius:12px;border:1px solid #ddd;font-size:16px;"></textarea>
+
+<button style="margin-top:25px;width:100%;padding:18px;border:none;background:#00a651;color:white;font-size:18px;border-radius:40px;cursor:pointer;transition:.3s;">
+Request Free Quote
+</button>
+
+</form>
+
+</div>
+
+</div>
+
+</section>
+
+<footer style="background:#0d47a1;color:white;padding:70px 8% 30px;">
+
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:40px;">
+
+<div>
+
+<img src="logo.jpg" style="width:80px;height:80px;border-radius:50%;margin-bottom:20px;">
+
+<h2>Cleaners in London</h2>
+
+<p style="margin-top:20px;color:#dbe9ff;">
+We Clean, You Relax.
+Professional domestic and commercial cleaning services across London with flexible appointments and affordable pricing.
+</p>
+
+</div>
+
+<div>
+
+<h3>Services</h3>
+
+<p style="margin-top:20px;">End of Tenancy Cleaning</p>
+
+<p>Deep House Cleaning</p>
+
+<p>Regular Housekeeping</p>
+
+<p>Domestic Cleaning</p>
+
+</div>
+<div>
+
+<h3>Contact</h3>
+
+<p style="margin-top:20px;">+44 20 7946 1234</p>
+
+<p>info@cleanersinlondon.co.uk</p>
+
+<p>Serving All London</p>
+
+<p>Facebook Link Here</p>
+
+</div>
+
+</div>
+
+<hr style="margin:50px 0;border:none;height:1px;background:rgba(255,255,255,.15);">
+
+<div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:20px;">
+
+<p>
+© 2026 Cleaners in London. All Rights Reserved.
+</p>
+
+<p>
+Designed by Soft Tech
+</p>
+
+</div>
+
+</footer>
+
+<script>
+
+document.querySelectorAll('a[href^="#"]').forEach(anchor=>{
+
+anchor.addEventListener("click",function(e){
+
+e.preventDefault();
+
+document.querySelector(this.getAttribute("href")).scrollIntoView({
+
+behavior:"smooth"
+
+});
+
+});
+
+});
+
+const button=document.querySelector("button");
+
+button.addEventListener("mouseenter",()=>{
+
+button.style.background="#0d47a1";
+
+});
+
+button.addEventListener("mouseleave",()=>{
+
+button.style.background="#00a651";
+
+});
+
+window.addEventListener("scroll",()=>{
+
+const header=document.querySelector("header");
+
+if(window.scrollY>60){
+
+header.style.boxShadow="0 8px 25px rgba(0,0,0,.15)";
+
+}else{
+
+header.style.boxShadow="0 3px 15px rgba(0,0,0,.08)";
+
+}
+
+});
+
+</script>
+
+</body>
+
+</html>
